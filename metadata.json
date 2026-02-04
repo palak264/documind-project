@@ -1,0 +1,5 @@
+{
+  "name": "DocuMind - AI Document Summarizer",
+  "description": "An intelligent document analysis tool that uses Gemini 3 Flash to extract insights and summarize text, PDFs, and images.",
+  "requestFramePermissions": []
+}
